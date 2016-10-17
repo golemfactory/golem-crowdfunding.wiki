@@ -20,7 +20,7 @@ Function | Precondition 1 | Precondition 2 | Precondition 3
 transfer() | b > E or t ≥ RM
 setMigrationAddress() | b > E or t ≥ RM | s = g | D = 0
 migrate() | D ≠ 0
-changeGolemFactoryAddress() | b ≥ E or t ≥ RM | s = g
+changeGolemFactoryAddress() | b > E or t ≥ RM | s = g
 genereateTokens() | b ≥ S | b ≤ E | Rv + t ≤ RM
 genereateEndowment() | b > E or t ≥ RM | not e
 withdrawFunds() | b > E or t ≥ RM
