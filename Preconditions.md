@@ -1,10 +1,10 @@
 # Params and variables
 
-- S - funding start block
-- E - funding end block (E ≥ S)
-- M - funding cap in ETH
+- Start - funding start block
+- End - funding end block (E ≥ S)
+- Max - funding cap in ETH
+- Min - funding min in ETH
 - R - token creation rate
-- D - migration address
 
 - b - current block
 - t - current number of tokens (token supply)
@@ -12,8 +12,32 @@
 - e - endowment generated flag
 - s - sender
 - g - Golem Factory
+- f - funding mode flag
+- d - migration address
+
+# Atomic states
+
+1. Funding `f`
+   1. Before `b < Start`
+   2. During `b ≥ Start and b ≤ End and t < Max`
+   3. After `b > End or t ≥ Max`
+      1. Failure `t ≥ Min`
+      2. Success `t < Min`
+2. Operational `not f`
+   1. Normal `not d`
+   2. Migration `d`
 
 # Functions
+
+- create(): During -> (During, Success)
+- refund(): Failure
+- finalize(): Success -> Normal
+- transfer(): Operational
+- startMigration(): Normal -> Migration
+- migrate(): Migration
+
+
+# ~~Functions~~
 
 Function | Precondition 1 | Precondition 2 | Precondition 3
 ---------|----------------|----------------|---------------
