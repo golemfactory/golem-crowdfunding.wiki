@@ -27,6 +27,8 @@
 
 # Functions
 
+## User functions
+
 - create(): Active -> (Active, Success)
 - refund(): Failure
 - finalize(): Success -> Normal
@@ -34,6 +36,11 @@
 - startMigration(): Normal -> Migration
 - migrate(): Migration
 - takeFunds(): Operational
+
+## Time transitions
+
+- Before -> Active
+- Active -> Failure
 
 
 # ~~Functions~~
