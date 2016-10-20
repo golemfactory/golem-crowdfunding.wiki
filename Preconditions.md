@@ -42,6 +42,8 @@
 - Before -> Active
 - Active -> Failure
 
+## Funding substates drawn
+
 ![Funding Substates](https://ipfs.io/ipfs/QmUmFgFqw6YLBpi5dTdNC4hm3ad6N6rymMNktdbeC4XAKV)
 
 # ~~Functions~~
