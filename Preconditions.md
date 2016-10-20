@@ -28,7 +28,7 @@
 
 # Functions
 
-- create(): During -> (During, Success)
+- create(): Active -> (Active, Success)
 - refund(): Failure
 - finalize(): Success -> Normal
 - transfer(): Operational
