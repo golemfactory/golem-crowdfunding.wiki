@@ -19,9 +19,8 @@
 1. Funding `f`
    1. Before `b < Start`
    2. Active `b ≥ Start and b ≤ End and t < Max`
-   3. Finished `b > End or t ≥ Max`
-      1. Failure `t < Min`
-      2. Success `t ≥ Min`
+   3. Failure `b > End and t < Min`
+   4. Success `(b > End and t ≥ Min) or t ≥ Max`
 2. Operational `not f`
    1. Normal `not d`
    2. Migration `d`
