@@ -2,9 +2,8 @@
 
 - Start - funding start block
 - End - funding end block (E ≥ S)
-- Max - funding cap in ETH
-- Min - funding min in ETH
-- R - token creation rate
+- Max - funding cap in tokens
+- Min - funding min in tokens
 
 - b - current block
 - t - current number of tokens (token supply)
@@ -35,9 +34,12 @@
 - transfer(): Operational
 - startMigration(): Normal -> Migration
 - migrate(): Migration
+- takeFunds(): Operational
 
 
 # ~~Functions~~
+
+This is outdated approach.
 
 Function | Precondition 1 | Precondition 2 | Precondition 3
 ---------|----------------|----------------|---------------
