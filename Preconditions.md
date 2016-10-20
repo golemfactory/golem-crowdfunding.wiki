@@ -20,8 +20,8 @@
    1. Before `b < Start`
    2. During `b ≥ Start and b ≤ End and t < Max`
    3. After `b > End or t ≥ Max`
-      1. Failure `t ≥ Min`
-      2. Success `t < Min`
+      1. Failure `t < Min`
+      2. Success `t ≥ Min`
 2. Operational `not f`
    1. Normal `not d`
    2. Migration `d`
