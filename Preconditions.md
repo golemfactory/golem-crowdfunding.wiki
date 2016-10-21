@@ -46,6 +46,8 @@
 
 ![Funding Substates](https://ipfs.io/ipfs/QmUmFgFqw6YLBpi5dTdNC4hm3ad6N6rymMNktdbeC4XAKV)
 
+![State Machine](https://ipfs.io/ipfs/QmZTKkM5mqutgQnPYHyjZZP5BLG47UEyEWPmRY6uzs6Kta)
+
 # ~~Functions~~
 
 This is outdated approach.
