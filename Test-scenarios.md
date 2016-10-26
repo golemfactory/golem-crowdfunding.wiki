@@ -62,3 +62,12 @@ After crowdfunding:
 14. Check that the crowdfunding is not active. 
 
 # Scenario 4: Max reached 
+
+During crowdfunding: 
+
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower then crowdsale's max. One of the accounts should be also a developer account.
+2. Check that it's not possible to send a transaction that would create more GNT tokens than max.
+3. Send final transaction that creates final number of GNT tokens equal to crowdsale's max. 
+4. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+5. Check that it's not possible to send more ETH to the contract. 
+6. Repeat all "after crowdfunding" steps from scenario 3. 
