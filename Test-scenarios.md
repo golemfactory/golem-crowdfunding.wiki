@@ -61,6 +61,17 @@ After crowdfunding:
 13. Check that it's not possible to run refund. 
 14. Check that the crowdfunding is not active. 
 
+Checking migration:
+1. Check that it's not possible to set migration agent from different account that GolemFactory.
+2. Check that it's possible to run migration. 
+3. Set migration agent from GolemFactory account (example migration contract should be used)> 
+4. Run migrate function for each node that has non-zero balance. 
+5. Check that each balance is equal to 0. 
+6. Check that total GNT amount is equal to 0. 
+7. Check that total migrate amoutn is equal to previous GNT amount. 
+8. Check that it's not possible anymore to run migration function. 
+
+
 # Scenario 4: Max reached 
 
 During crowdfunding: 
@@ -70,4 +81,4 @@ During crowdfunding:
 3. Send final transaction that creates final number of GNT tokens equal to crowdsale's max. 
 4. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
 5. Check that it's not possible to send more ETH to the contract. 
-6. Repeat all "after crowdfunding" steps from scenario 3. 
+6. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
