@@ -1,15 +1,40 @@
-1. No token is created during the crowdsale 
-    1. Try to send ether to the contract before crowdsale begins.
-        1. Transaction should fail, no token should be created, no ETH should be transfered to the contract. 
-    2. Try to send ether to the contract after crowdsale ends. 
-        1. Transaction should fail, no token should be created, no ETH should be transfered to the contract. 
-    3. Check that running finalize function after contract ends is not possible. 
+# Scenarios
+1. No token is created during the crowdsale.
 2. Min is not reached before crowsale ends. 
-    1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower than crowdsale's min. 
-         1. GNT balance for each address should be as high as expected. For account that has sended ETH twice it should be 
-            equal to the sum of bought tokens, total amount of tokens in contract should be equal the sum of accounts            balances, total amount of ETH in the contract should be equal to the sum of sended ETH. 
-    2. Check that running finalize function after contract ends is not possible. 
-    2. After contract ends, call refund function for each account.
-         1. For each account the balance after refund should be equal to 0, total amount of ETH after refund should be equal to 0, total number of GNT after refund should be equal to 0. 
 3. Min is reached, but max cap is not reached before crowsale ends. 
 4. Max cap reached before crowsale ends. 
+
+# Scanerio 1: No token created
+
+Before crowdfunding:
+
+1. Check that it's not possible to send ether to the contract. 
+
+After crowdfunding: 
+
+1. Check that running finalize function after contract end is not possible. 
+2. Check that total ETH is equal to 0 
+3. Check that total number of GNT is equal to 0. 
+4. Check that it's not possible to send ether to the contract
+
+# Scenario 2: Min not reached - refund 
+
+During crowdfunding: 
+
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower than crowdsale's min. 
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+
+After crowdfunding: 
+
+1. Check that running finalize function after contract ends is not possible. 
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+3. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
+4. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
+5. Run refund function for each address that took part in the crowdfunding. 
+6. Check that each node return back the amount of ETH that it has sended. 
+7. Check that GNT balance for each address is equal to 0. 
+8. Check that total number of GNT created is equal to 0. 
+
+# Scenario 3: Min reached, max not reached
+
+# Scenario 4: Max reached 
