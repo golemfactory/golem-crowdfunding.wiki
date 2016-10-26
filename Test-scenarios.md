@@ -23,10 +23,11 @@ During crowdfunding:
 
 1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower than crowdsale's min. 
 2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+3. Check that running finalize function is not possible. 
 
 After crowdfunding: 
 
-1. Check that running finalize function after contract ends is not possible. 
+1. Check that running finalize function is not possible. 
 2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
 3. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
 4. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
@@ -36,5 +37,20 @@ After crowdfunding:
 8. Check that total number of GNT created is equal to 0. 
 
 # Scenario 3: Min reached, max not reached
+
+During crowdfunding: 
+
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be higher than crowdsale's min, but lower than crowdsale's max. 
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+3. Check that running finalize function is not possible. 
+
+After crowdfunding: 
+
+1. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+2. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
+3. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
+4. Check that it is not possible to run refund function for any node. 
+5. Run the finalize function from GolemFactory node
+6. Check that the number of total GNT token has increased. 
 
 # Scenario 4: Max reached 
