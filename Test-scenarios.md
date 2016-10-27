@@ -80,6 +80,7 @@ After crowdfunding:
    * https://testnet.etherscan.io/tx/0x859d8dd87949d491e83c970b9348197b4901e3c047849357579072a9007380d6
    * https://testnet.etherscan.io/tx/0x68accbd634576f46b3644c10ceafae399b5fb8894dd9be5696df85f7c215d5a9
 5. Run the finalize function from GolemFactory node
+   * https://testnet.etherscan.io/tx/0xad9e1325322992cb90bb3d9b790f8e40a292e7831313e3e82c53f2a71214ce3d
 6. Check that the number of total GNT token has increased by ~ 21.95%. 
 7. Check that the number of tokens for developers is equal to 6% of total GNT. 
 8. Check that the number of tokens for GolemFactory is equal to 12% of total GNT. 
