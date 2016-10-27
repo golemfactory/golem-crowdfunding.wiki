@@ -77,7 +77,7 @@ After crowdfunding:
 3. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. - Checked
 4. Check that it is not possible to run refund function for any node. 
    * https://testnet.etherscan.io/tx/0x89259ec16a4da58bce823360e5dcaa83b92cc1723787134af9bbb38c6dc2b11c
-   * hhttps://testnet.etherscan.io/tx/0x859d8dd87949d491e83c970b9348197b4901e3c047849357579072a9007380d6
+   * https://testnet.etherscan.io/tx/0x859d8dd87949d491e83c970b9348197b4901e3c047849357579072a9007380d6
    * https://testnet.etherscan.io/tx/0x68accbd634576f46b3644c10ceafae399b5fb8894dd9be5696df85f7c215d5a9
 5. Run the finalize function from GolemFactory node
 6. Check that the number of total GNT token has increased by ~ 21.95%. 
