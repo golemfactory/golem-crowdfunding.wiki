@@ -81,12 +81,12 @@ After crowdfunding:
    * https://testnet.etherscan.io/tx/0x68accbd634576f46b3644c10ceafae399b5fb8894dd9be5696df85f7c215d5a9
 5. Run the finalize function from GolemFactory node
    * https://testnet.etherscan.io/tx/0xad9e1325322992cb90bb3d9b790f8e40a292e7831313e3e82c53f2a71214ce3d
-6. Check that the number of total GNT token has increased by ~ 21.95%. 
+6. Check that the number of total GNT token has increased, so old GNT= 82% * new GNT. - Checked
 7. Check that the number of tokens for developers is equal to 6% of total GNT. 
-8. Check that the number of tokens for GolemFactory is equal to 12% of total GNT. 
+8. Check that the number of tokens for GolemFactory is equal to 12% of total GNT. - Checked
 9. Check that token balance for each developer is as high as expected. 
 10. Check that other users balances where not changed. 
-11. Check that whole contract ETH has been send to GolemFactory. 
+11. Check that whole contract ETH has been send to GolemFactory. - Checked 
 12. Check that it's not possible to run finalize. 
 13. Check that it's not possible to run refund. 
 14. Check that the crowdfunding is not active. 
