@@ -46,8 +46,8 @@ After crowdfunding:
 1. Check that running finalize function is not possible. 
     * https://testnet.etherscan.io/tx/0x9e82da5ee5dd60d26c67c73dbf3195418143efbd879b9073eecd3db638e98493
 2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). - Checked
-3. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
-4. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
+3. Check that amount of  ETH in the contract is equal to ETH send with all tranactions. 
+4. Check that total number of created GNT tokens is equal to the sum of all nodes balances. 
 5. Run refund function for each address that took part in the crowdfunding. 
 6. Check that each node return back the amount of ETH that it has sent. 
 7. Check that GNT balance for each address is equal to 0. 
@@ -66,7 +66,7 @@ https://testnet.etherscan.io/tx/0x58eae85382471502e50078515e9890a73f9e3407785070
    * Dev account: 
 https://testnet.etherscan.io/tx/0x066f3508e138c2bb59ce0c958996ffbee27bc82a4c1755ebb96725214a079be0
    * Additional: https://testnet.etherscan.io/tx/0x066f3508e138c2bb59ce0c958996ffbee27bc82a4c1755ebb96725214a079be0
-2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). 
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). - Checked
 3. Check that running finalize function is not possible. 
    * https://testnet.etherscan.io/tx/0xd4adb125afcdcaa51dd520d68b214dd13542217a906ff39807081396532fc915
 
