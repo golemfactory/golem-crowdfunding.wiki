@@ -62,6 +62,7 @@ After crowdfunding:
 14. Check that the crowdfunding is not active. 
 
 Checking migration:
+
 1. Check that it's not possible to set migration agent from different account that GolemFactory.
 2. Check that it's possible to run migration. 
 3. Set migration agent from GolemFactory account (example migration contract should be used)> 
