@@ -25,6 +25,8 @@ After crowdfunding:
 
 # Scenario 2: Min not reached - refund 
 
+https://testnet.etherscan.io/address/0x8e762208d5251ac4a94f5920e8aee5eed8b62ff9
+
 During crowdfunding: 
 
 1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower than crowdsale's min. 
