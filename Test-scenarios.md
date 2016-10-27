@@ -54,9 +54,11 @@ After crowdfunding:
 
 # Scenario 3: Min reached, max not reached
 
+https://testnet.etherscan.io/address/0xcfa0a824b560de7edad64f021c8028df50cb1293
+
 During crowdfunding: 
 
-1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be higher than crowdsale's min, but lower than crowdsale's max. One of the accounts should be also a developer account.
+1. Send at least 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be higher than crowdsale's min, but lower than crowdsale's max. One of the accounts should be also a developer account.
 2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 3. Check that running finalize function is not possible. 
 
@@ -93,7 +95,7 @@ Checking migration:
 
 During crowdfunding: 
 
-1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower then crowdsale's max. One of the accounts should be also a developer account.
+1. Send at least 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower then crowdsale's max. One of the accounts should be also a developer account.
 2. Check that it's not possible to send a transaction that would create more GNT tokens than max.
 3. Send final transaction that creates final number of GNT tokens equal to crowdsale's max. 
 4. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
