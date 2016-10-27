@@ -4,7 +4,7 @@
 3. Min is reached, but max cap is not reached before crowsale ends. 
 4. Max cap reached before crowsale ends. 
 
-# Scanerio 1: No token created 
+# Scenerio 1: No token created 
 
 https://testnet.etherscan.io/address/0xc3981aca7926144d06ce90fffed2e2fa48a933fe
 
