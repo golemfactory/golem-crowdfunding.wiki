@@ -29,18 +29,18 @@ https://testnet.etherscan.io/address/0x8e762208d5251ac4a94f5920e8aee5eed8b62ff9
 
 During crowdfunding: 
 
-1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower than crowdsale's min. 
-2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower than crowdsale's min. 
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 3. Check that running finalize function is not possible. 
 
 After crowdfunding: 
 
 1. Check that running finalize function is not possible. 
-2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 3. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
 4. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
 5. Run refund function for each address that took part in the crowdfunding. 
-6. Check that each node return back the amount of ETH that it has sended. 
+6. Check that each node return back the amount of ETH that it has sent. 
 7. Check that GNT balance for each address is equal to 0. 
 8. Check that total number of GNT created is equal to 0. 
 
@@ -48,13 +48,13 @@ After crowdfunding:
 
 During crowdfunding: 
 
-1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be higher than crowdsale's min, but lower than crowdsale's max. One of the accounts should be also a developer account.
-2. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be higher than crowdsale's min, but lower than crowdsale's max. One of the accounts should be also a developer account.
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 3. Check that running finalize function is not possible. 
 
 After crowdfunding: 
 
-1. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+1. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 2. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
 3. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
 4. Check that it is not possible to run refund function for any node. 
@@ -85,9 +85,9 @@ Checking migration:
 
 During crowdfunding: 
 
-1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sended should be lower then crowdsale's max. One of the accounts should be also a developer account.
+1. Send 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower then crowdsale's max. One of the accounts should be also a developer account.
 2. Check that it's not possible to send a transaction that would create more GNT tokens than max.
 3. Send final transaction that creates final number of GNT tokens equal to crowdsale's max. 
-4. Check that GNT balance for each address is as high as expected (1000 * amount of sended ETH).
+4. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 5. Check that it's not possible to send more ETH to the contract. 
 6. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
