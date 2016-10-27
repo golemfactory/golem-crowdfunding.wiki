@@ -37,7 +37,7 @@ https://testnet.etherscan.io/tx/0xe92d0f073d9bb0ebcc8ed4877121e5c1436aa5546603d1
    * Additional: 
 https://testnet.etherscan.io/tx/0x210d4963545974e0911d3629bd3916c15891b8a2ddfff07de3d9463438eeb2c0
 
-2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
+2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH) - Checked
 3. Check that running finalize function is not possible. 
    * https://testnet.etherscan.io/tx/0x0e5cf0eb3e692f846b84d430e2d856422fc36680af56d0bd1207da251b6a517a
 
