@@ -17,9 +17,11 @@ Before crowdfunding:
 After crowdfunding: 
 
 1. Check that running finalize function after contract end is not possible. 
-2. Check that total ETH is equal to 0 
-3. Check that total number of GNT is equal to 0. 
+    https://testnet.etherscan.io/tx/0xd329bf269932a82309559ffe83c1c036ed78c47a1798f4e5237e73699e4e06b2
+2. Check that total ETH is equal to 0  - https://testnet.etherscan.io/address/0xc3981aca7926144d06ce90fffed2e2fa48a933fe
+3. Check that total number of GNT is equal to 0. - Checked
 4. Check that it's not possible to send ether to the contract
+   * https://testnet.etherscan.io/tx/0x59c18350cd46b7cf9fc3e982e9c91a4e23c174d1449d96ff0304791ba49df72d
 
 # Scenario 2: Min not reached - refund 
 
