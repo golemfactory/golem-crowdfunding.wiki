@@ -59,8 +59,15 @@ https://testnet.etherscan.io/address/0xcfa0a824b560de7edad64f021c8028df50cb1293
 During crowdfunding: 
 
 1. Send at least 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be higher than crowdsale's min, but lower than crowdsale's max. One of the accounts should be also a developer account.
+   * Account with two transactions: 
+https://testnet.etherscan.io/tx/0x3519a2129de99dbc268528ab63abc66cc98587ac683620a92ebefb73e08452df
+https://testnet.etherscan.io/tx/0x58eae85382471502e50078515e9890a73f9e3407785070c22d8a0c4d397dabac
+   * Dev account: 
+https://testnet.etherscan.io/tx/0x066f3508e138c2bb59ce0c958996ffbee27bc82a4c1755ebb96725214a079be0
+   * Additional: https://testnet.etherscan.io/tx/0x066f3508e138c2bb59ce0c958996ffbee27bc82a4c1755ebb96725214a079be0
 2. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
 3. Check that running finalize function is not possible. 
+   * https://testnet.etherscan.io/tx/0xd4adb125afcdcaa51dd520d68b214dd13542217a906ff39807081396532fc915
 
 After crowdfunding: 
 
