@@ -4,11 +4,15 @@
 3. Min is reached, but max cap is not reached before crowsale ends. 
 4. Max cap reached before crowsale ends. 
 
-# Scanerio 1: No token created
+# Scanerio 1: No token created 
+
+https://testnet.etherscan.io/address/0xc3981aca7926144d06ce90fffed2e2fa48a933fe
 
 Before crowdfunding:
 
 1. Check that it's not possible to send ether to the contract. 
+    * https://testnet.etherscan.io/tx/0xc77332c3e4b7159657bf4c57f1110600499d76ca59ea7f8ba2141c7bfc9f22ad
+    * https://testnet.etherscan.io/tx/0x3953013890cae5f433e202ddd147e405b2c70521daab9d6299510ee5c6ffc0d8
 
 After crowdfunding: 
 
