@@ -72,9 +72,9 @@ https://testnet.etherscan.io/tx/0x066f3508e138c2bb59ce0c958996ffbee27bc82a4c1755
 
 After crowdfunding: 
 
-1. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
-2. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. 
-3. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. 
+1. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). - Checked
+2. Check that amount of  ETH in the contract is equal to ETH send with 4 tranactions. - Checked
+3. Check that total number of created GNT tokens is equal to the sum of 3 nodes balances. - Checked
 4. Check that it is not possible to run refund function for any node. 
 5. Run the finalize function from GolemFactory node
 6. Check that the number of total GNT token has increased by ~ 21.95%. 
