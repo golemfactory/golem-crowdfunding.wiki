@@ -122,7 +122,7 @@ https://testnet.etherscan.io/tx/0x4af9007cd1e3947d19010cc119e2ef0bebd0e4ca43457c
 https://testnet.etherscan.io/tx/0x3b8045bf9c8ba803016107154d6d551ca9fc807a6b2d9bac0abdacd273ba84f0
 2. Check that it's not possible to send a transaction that would create more GNT tokens than max.
 https://testnet.etherscan.io/tx/0x7701c6a511462cb3c019a28288be1c3d7d8255cd831bb154be6142e0a5643b9a
-3. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
+3. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). - Checked
 4. Check that it's not possible to send more ETH to the contract. 
 https://testnet.etherscan.io/tx/0x33f84cd0902cd2ccd1a347e448148a7bf14043337f01cdd2c217e5a22fe3c1a8
 5. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
