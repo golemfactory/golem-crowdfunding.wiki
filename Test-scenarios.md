@@ -125,4 +125,4 @@ https://testnet.etherscan.io/tx/0x7701c6a511462cb3c019a28288be1c3d7d8255cd831bb1
 3. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH). - Checked
 4. Check that it's not possible to send more ETH to the contract. 
 https://testnet.etherscan.io/tx/0x33f84cd0902cd2ccd1a347e448148a7bf14043337f01cdd2c217e5a22fe3c1a8
-5. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
+5. Repeat "after crowdfunding" steps (1-14) from scenario 3.  - Checked
