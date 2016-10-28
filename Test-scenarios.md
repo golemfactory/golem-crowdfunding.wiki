@@ -113,8 +113,16 @@ https://testnet.etherscan.io/address/0xec5a3af71163798e7ab6cd2987fca2734d0bab80
 During crowdfunding: 
 
 1. Send at least 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower then crowdsale's max. One of the accounts should be also a developer account.
+  * Account with two transactions: 
+https://testnet.etherscan.io/address/0xf7597ec9c5b6abc0d0decf176f66726db3f5a4dc
+https://testnet.etherscan.io/tx/0x4af9007cd1e3947d19010cc119e2ef0bebd0e4ca43457c9a2ed28590dcc4384b
+   * Dev account: 
+https://testnet.etherscan.io/tx/0x4af9007cd1e3947d19010cc119e2ef0bebd0e4ca43457c9a2ed28590dcc4384b
+   * Additional:
+https://testnet.etherscan.io/tx/0x3b8045bf9c8ba803016107154d6d551ca9fc807a6b2d9bac0abdacd273ba84f0
 2. Check that it's not possible to send a transaction that would create more GNT tokens than max.
-3. Send final transaction that creates final number of GNT tokens equal to crowdsale's max. 
-4. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
-5. Check that it's not possible to send more ETH to the contract. 
-6. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
+https://testnet.etherscan.io/tx/0x7701c6a511462cb3c019a28288be1c3d7d8255cd831bb154be6142e0a5643b9a
+3. Check that GNT balance for each address is as high as expected (1000 * amount of sent ETH).
+4. Check that it's not possible to send more ETH to the contract. 
+https://testnet.etherscan.io/tx/0x33f84cd0902cd2ccd1a347e448148a7bf14043337f01cdd2c217e5a22fe3c1a8
+5. Repeat "after crowdfunding" steps (1-14) from scenario 3. 
