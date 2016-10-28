@@ -49,9 +49,9 @@ After crowdfunding:
 3. Check that amount of  ETH in the contract is equal to ETH send with all tranactions. - Checked 
 4. Check that total number of created GNT tokens is equal to the sum of all nodes balances. - Checked
 5. Run refund function for each address that took part in the crowdfunding. 
-6. Check that each node return back the amount of ETH that it has sent. 
-7. Check that GNT balance for each address is equal to 0. 
-8. Check that total number of GNT created is equal to 0. 
+6. Check that each node return back the amount of ETH that it has sent. - Checked
+7. Check that GNT balance for each address is equal to 0. - Checked
+8. Check that total number of GNT created is equal to 0. - Checked
 
 # Scenario 3: Min reached, max not reached
 
