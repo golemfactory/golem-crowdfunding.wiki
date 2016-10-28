@@ -108,6 +108,8 @@ Checking migration:
 
 # Scenario 4: Max reached 
 
+https://testnet.etherscan.io/address/0xec5a3af71163798e7ab6cd2987fca2734d0bab80
+
 During crowdfunding: 
 
 1. Send at least 4 transactions with small number of ETH from 3 different accounts when crowdfunding is active (one account sends ether twice). Total sum of ETH sent should be lower then crowdsale's max. One of the accounts should be also a developer account.
