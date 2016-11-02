@@ -94,18 +94,6 @@ After crowdfunding:
     * https://testnet.etherscan.io/tx/0x9baa50b323a038df608445aebc91eff4a8b9f2b17e0ae77eeed69e9952abab88
 14. Check that the crowdfunding is not active. - Checked
 
-Checking migration:
-
-1. Check that it's not possible to set migration agent from different account that GolemFactory.
-2. Check that it's possible to run migration. 
-3. Set migration agent from GolemFactory account (example migration contract should be used)> 
-4. Run migrate function for each node that has non-zero balance. 
-5. Check that each balance is equal to 0. 
-6. Check that total GNT amount is equal to 0. 
-7. Check that total migrate amoutn is equal to previous GNT amount. 
-8. Check that it's not possible anymore to run migration function. 
-
-
 # Scenario 4: Max reached 
 
 https://testnet.etherscan.io/address/0xec5a3af71163798e7ab6cd2987fca2734d0bab80
@@ -126,3 +114,25 @@ https://testnet.etherscan.io/tx/0x7701c6a511462cb3c019a28288be1c3d7d8255cd831bb1
 4. Check that it's not possible to send more ETH to the contract. 
 https://testnet.etherscan.io/tx/0x33f84cd0902cd2ccd1a347e448148a7bf14043337f01cdd2c217e5a22fe3c1a8
 5. Repeat "after crowdfunding" steps (1-14) from scenario 3.  - Checked
+
+
+# Migration
+
+Checking migration:
+
+Token: https://testnet.etherscan.io/address/0x1ba8acbbf612dbe521b7304cfdd0506a8c50ee76
+Target token: https://testnet.etherscan.io/address/0xa20CE0bf4Acf398aF9B9b3AE41b942c8761b9eA6
+Migration agent: https://testnet.etherscan.io/address/0x50A79FCc4184E94eDf6F2f8E28189717EfD753c0
+
+1. Check that it's possible to run migration.  - Checked
+2. Set migration agent from GolemFactory account (example migration contract should be used)
+
+https://testnet.etherscan.io/tx/0x43f3adeb2576ecc7de373f93437bc136bb983c6f35e3851b722e8ff7c7605857
+
+3. Run migrate function for some nodes that have non-zero balance.  
+
+* https://testnet.etherscan.io/tx/0x03418208e8ad7e6fc9a1113394ea74efedf6b2f25cdc2fc5b184332011c35d20
+* https://testnet.etherscan.io/tx/0xbe954562d8bc95c4b42ce94060d4b786003b289feffef6e0140b0414deb3e294
+* https://testnet.etherscan.io/tx/0x77d6bb1ca3f261cc3b3f564c49b5761568ae1603082272f2f5359765f22ae246
+* https://testnet.etherscan.io/tx/0xb18d89f80df42a82f8aaaedc636c254dd2d04727bda6f845ae8ff0eb652db88e
+4. Check that total migrate amount is equal to previous GNT amount. - Checked
