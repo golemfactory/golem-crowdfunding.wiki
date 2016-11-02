@@ -126,13 +126,10 @@ Migration agent: https://testnet.etherscan.io/address/0x50A79FCc4184E94eDf6F2f8E
 
 1. Check that it's possible to run migration.  - Checked
 2. Set migration agent from GolemFactory account (example migration contract should be used)
-
-https://testnet.etherscan.io/tx/0x43f3adeb2576ecc7de373f93437bc136bb983c6f35e3851b722e8ff7c7605857
-
+    * https://testnet.etherscan.io/tx/0x43f3adeb2576ecc7de373f93437bc136bb983c6f35e3851b722e8ff7c7605857
 3. Run migrate function for some nodes that have non-zero balance.  
-
-* https://testnet.etherscan.io/tx/0x03418208e8ad7e6fc9a1113394ea74efedf6b2f25cdc2fc5b184332011c35d20
-* https://testnet.etherscan.io/tx/0xbe954562d8bc95c4b42ce94060d4b786003b289feffef6e0140b0414deb3e294
-* https://testnet.etherscan.io/tx/0x77d6bb1ca3f261cc3b3f564c49b5761568ae1603082272f2f5359765f22ae246
-* https://testnet.etherscan.io/tx/0xb18d89f80df42a82f8aaaedc636c254dd2d04727bda6f845ae8ff0eb652db88e
+    * https://testnet.etherscan.io/tx/0x03418208e8ad7e6fc9a1113394ea74efedf6b2f25cdc2fc5b184332011c35d20
+    * https://testnet.etherscan.io/tx/0xbe954562d8bc95c4b42ce94060d4b786003b289feffef6e0140b0414deb3e294
+    * https://testnet.etherscan.io/tx/0x77d6bb1ca3f261cc3b3f564c49b5761568ae1603082272f2f5359765f22ae246
+    * https://testnet.etherscan.io/tx/0xb18d89f80df42a82f8aaaedc636c254dd2d04727bda6f845ae8ff0eb652db88e
 4. Check that total migrate amount is equal to previous GNT amount. - Checked
